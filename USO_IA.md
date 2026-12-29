@@ -27,7 +27,18 @@ Prompt: Creame una matriz de medición entre los modelos seleccionados:
 LightGBM
 Regresión logística
 
-Se debe incluir el AUC, intervalo de confianza, 
+Se debe incluir el AUC, intervalo de confianza, límites superior e inferior.
+Decisión: utilizado, permitió decidir el modelo a escoger en el ejercicio y evaluar su desempeño.
 
 ENTREGABLE: Fragmento de código en 21_modelo_propuesto.ipynb
+
+PREGUNTA 3.1 - 3.2.
+
+IA Usada: Claude
+
+Prompt: crea una ventana para realizar el etiquetado de los 200 casos en el csv compartido, donde se pueda visualizar el texto, y posteriormente crea una sección de comparación para medir la precisión de las clasificaciones por cada método.
+
+Entregable: fragmento de código en 03_clasificacion_pqrs.ipynb
+Decisión: utilizado, ya que por temas de licencias no tengo Office en el PC para realizarlo desde el CSV directamente.
+
 
