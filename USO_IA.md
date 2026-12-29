@@ -19,3 +19,15 @@ Prompt: Creame una medición segmentada por mes del AUC, junto con los límites 
 ENTREGABLE: Fragmento de código en 21_validacion_modelo_actual.ipynb
 DECISIÓN: Usado
 
+PREGUNTA 2.2.
+
+IA Usada: Claude
+
+Prompt: Creame una matriz de medición entre los modelos seleccionados:
+LightGBM
+Regresión logística
+
+Se debe incluir el AUC, intervalo de confianza, 
+
+ENTREGABLE: Fragmento de código en 21_modelo_propuesto.ipynb
+
