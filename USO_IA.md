@@ -41,4 +41,10 @@ Prompt: crea una ventana para realizar el etiquetado de los 200 casos en el csv 
 Entregable: fragmento de código en 03_clasificacion_pqrs.ipynb
 Decisión: utilizado, ya que por temas de licencias no tengo Office en el PC para realizarlo desde el CSV directamente.
 
+README
+
+IA Usada: Claude
+
+Prompt: crea un listado de las librerías, rutas y ubicaciones para el documento readme del repositorio.
+
 
