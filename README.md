@@ -1,0 +1,1 @@
+Versión de python usada: 3.9.13
